@@ -4,6 +4,7 @@ Use `pip install cue4parse` to install.
 
 * PyPi project page: https://pypi.org/project/cue4parse/
 * Example: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
+* Also see cli.py sources, there's much more code there.
 
 ## Development
 

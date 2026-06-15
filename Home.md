@@ -13,12 +13,12 @@ Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Delete `%LOCALA
 
 I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there).
 
+Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI.
+
 ## Development
 
 You can install it locally with `pip install -e . --force` in the repository root.
 
 If you fork it and make your own PyPi project. It uploads automatically on toml version change, using trusted publishing in the project settings.
-
-Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI.
 
 CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.

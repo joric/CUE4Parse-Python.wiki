@@ -10,6 +10,6 @@ Use `pip install cue4parse` to install.
 
 You can install it locally with `pip install -e . --force` in the repository root.
 
-If you fork it and make your own PyPi project it uploads automatically on toml version change, you just have to add trusted publishing in project settings.
+If you fork it and make your own PyPi project it uploads automatically on toml version change, you just have to add trusted publishing in the project settings.
 
 CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.

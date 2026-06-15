@@ -1,7 +1,7 @@
 Welcome to the CUE4Parse-Python wiki!
 
 * A fully-functional and complete replacement for [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) but doesn't need building and supports scripting.
-* It doesn't try to rewrite the thing it's piggybacking off native DLLs of the project that's the most updated at the moment.
+* It doesn't try to reimplement anything, it's piggybacking off native DLLs of the project that's the most updated at the moment.
 
 Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Use Python for scripting.
 

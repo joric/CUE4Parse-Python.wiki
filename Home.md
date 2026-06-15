@@ -1,4 +1,6 @@
-Welcome to the CUE4Parse-Python wiki! Also see https://github.com/joric/CUE4Parse.CLI/wiki
+Welcome to the CUE4Parse-Python wiki!
+
+It's already a fully-functional and complete replacement for https://github.com/joric/CUE4Parse.CLI/wiki
 
 Use `pip install cue4parse` to install.
 

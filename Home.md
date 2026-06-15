@@ -17,7 +17,7 @@ I didn't like the idea of installing libraries on `pip install` because it requi
 
 You can install it locally with `pip install -e . --force` in the repository root.
 
-If you fork it and make your own PyPi project it uploads automatically on toml version change, you just have to add trusted publishing in the project settings.
+If you fork it and make your own PyPi project it uploads automatically on toml version change, using trusted publishing in the project settings.
 
 Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI.
 

@@ -3,8 +3,10 @@ Welcome to the CUE4Parse-Python wiki! Also see https://github.com/joric/CUE4Pars
 Use `pip install cue4parse` to install.
 
 * PyPi project page: https://pypi.org/project/cue4parse/
-* Example: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
-* More code: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
+* CLI code: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
+* Example code: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
+
+CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.
 
 ## Development
 

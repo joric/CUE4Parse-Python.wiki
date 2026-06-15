@@ -9,7 +9,7 @@ Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Delete `%LOCALA
 * Example usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
 * CLI code (bigger example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 
-I didn't like the idea of installing libraries on `pip install` because it would need packing libraries with every wheel, that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there).
+I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel, that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there).
 
 You can install it locally with `pip install -e . --force` in the repository root.
 

@@ -3,6 +3,8 @@ Welcome to the CUE4Parse-Python wiki!
 * A functional and complete replacement for [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) in Python, fully scriptable and doesn't need building.
 * It doesn't implement anything, it piggybacks off the native DLLs of the best flagship product ([CUE4Parse](https://github.com/FabianFG/CUE4Parse)).
 
+## Usage
+
 Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Delete `%LOCALAPPDATA%/cue4parse/libs` to update libraries.
 
 * PyPi project page: https://pypi.org/project/cue4parse/
@@ -10,6 +12,8 @@ Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Delete `%LOCALA
 * CLI code (bigger example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 
 I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there).
+
+## Development
 
 You can install it locally with `pip install -e . --force` in the repository root.
 

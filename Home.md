@@ -7,7 +7,7 @@ Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Delete `%LOCALA
 
 * PyPi project page: https://pypi.org/project/cue4parse/
 * Example usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
-* CLI code: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py (the big example)
+* CLI code (bigger example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 
 ## Development
 

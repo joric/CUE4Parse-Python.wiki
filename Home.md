@@ -6,11 +6,10 @@ Use `pip install cue4parse` to install.
 * CLI code: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 * Example code: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
 
-CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.
-
 ## Development
 
 You can install it locally with `pip install -e . --force` in the repository root.
 
 If you fork it and make your own PyPi project it uploads automatically on toml version change, you just have to add trusted publishing.
 
+CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.

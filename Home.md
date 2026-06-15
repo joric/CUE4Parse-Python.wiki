@@ -17,4 +17,4 @@ If you fork it and make your own PyPi project it uploads automatically on toml v
 
 CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.
 
-Scripting could be very advanced, and it doesn't need disk space to read data, which is very cool.
+Your scripting could be very advanced, and it doesn't need disk space to read data, which is very cool.

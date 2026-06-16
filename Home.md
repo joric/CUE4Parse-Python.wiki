@@ -5,7 +5,7 @@ Welcome to the CUE4Parse-Python wiki!
 
 ## Installation
 
-Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Delete `%LOCALAPPDATA%/cue4parse/libs` to update libraries.
+Use `pip install cue4parse` to install. Run `cue4parse` for CLI. Downloads libraries to `%LOCALAPPDATA%/cue4parse/libs` on first run.
 
 * PyPi project page: https://pypi.org/project/cue4parse/
 * Example usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py

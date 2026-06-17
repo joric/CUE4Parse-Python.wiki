@@ -19,6 +19,6 @@ You can install it locally with `pip install -e . --force` in the repository roo
 
 If you fork it and make your own PyPi project. It uploads automatically on toml version change, using trusted publishing in the project settings.
 
-Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI.
+Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI (`cue4parse` executable).
 
 CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.

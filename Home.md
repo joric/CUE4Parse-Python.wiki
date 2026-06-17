@@ -1,6 +1,6 @@
 Welcome to the CUE4Parse-Python wiki!
 
-* Complete replacement for [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) in Python, scriptable, cross-platform and doesn't need building.
+* Complete replacement for [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) in Python, fully scriptable, cross-platform and doesn't need building.
 * Piggybacks off the native DLLs of the best flagship product ([CUE4Parse](https://github.com/FabianFG/CUE4Parse)), doesn't try to implement stuff (yet).
 
 ## Installation

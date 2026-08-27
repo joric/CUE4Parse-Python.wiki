@@ -22,3 +22,5 @@ The PyPi distro uploads automatically on toml version change, using trusted publ
 Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI (`cue4parse` executable).
 
 CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.
+
+To use CLI just run cue4parse.exe, command-line options are the same as in C# version.

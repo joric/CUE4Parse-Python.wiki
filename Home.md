@@ -23,4 +23,4 @@ Use `from cue4parse import *` for scripting, you will have all the headers and c
 
 CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.
 
-To use CLI just run `cue4parse.exe`, command-line options are the same as in C# version.
+To use CLI just run `cue4parse` executable (must be in paths), command-line options are the same as in C# version.

@@ -15,7 +15,7 @@ Use `pip install cue4parse` to install. Run `cue4parse` for CLI. First run downl
 
 You can install it locally with `pip install -e . --force` in the repository root.
 
-From then you can just run and debug `cli.py` and all the other files locally.
+From then you can just run and debug `cli.py` and all the other files locally. Run `setup.bat` or `setup.sh` to get dlls.
 
 I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there). You can update current version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs`.
 

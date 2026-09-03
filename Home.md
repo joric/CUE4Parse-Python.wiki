@@ -15,16 +15,10 @@ Use `--reinstall` option to download DLLs, with an optional `--rebuild` option t
 
 ## Development
 
-You can install it locally with `pip install -e . --force` in the repository root.
-
-From then you can just run and debug `cli.py` and all the other files locally. Run `setup.bat` or `setup.sh` to get dlls.
-
-I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there). You can update current version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs`.
-
-The PyPi distro uploads automatically on toml version change, using trusted publishing in the project settings.
-
-Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI (`cue4parse` executable).
-
-CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.
-
-To use CLI just run `cue4parse` executable (must be in paths), command-line options are the same as in C# version.
+* You can install it locally with `pip install -e . --force` in the repository root.
+* From then you can just run and debug `cli.py` and all the other files locally. Run `setup.bat` or `setup.sh` to get dlls.
+* I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there). You can update current version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs`.
+* The PyPi distro uploads automatically on toml version change, using trusted publishing in the project settings.
+* Use `from cue4parse import *` for scripting, you will have all the headers and classes used in CLI (`cue4parse` executable).
+* CLI supposed to be extendable with `import cue4parse.cli as cli`, working on it.
+* To use CLI just run `cue4parse` executable (must be in paths), command-line options are the same as in C# version.

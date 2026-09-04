@@ -18,4 +18,4 @@ First run pulls DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Use `--reinstall` to re
 * I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run (or skips that if libraries are already there). You can update current version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs` (`~/.local/share/cue4parse/libs` on Linux).
 * Use `from cue4parse import *` for scripting, you will have all the headers and classes, see `example.py`.
 * CLI is also supposed to be extendable with `import cue4parse.cli as cli`.
-* The PyPi distro publishes automatically on toml version change in commit, uses trusted publishing in the project settings.
+* The PyPi distro publishes automatically on toml version change in commit, using trusted publishing in the project settings.

@@ -11,7 +11,7 @@ Use `pip install cue4parse` to install, `pip show --files cue4parse` to show exe
 * Example usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
 * CLI code (bigger example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 
-First run downloads DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Use `--reinstall` to re-download DLLs, `--rebuild` to rebuild DLLs.
+First run downloads DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Use `--reinstall` to re-download, `--rebuild` to rebuild.
 
 ## Development
 

@@ -5,13 +5,13 @@ Welcome to the CUE4Parse-Python wiki!
 
 ## Installation
 
-Use `pip install cue4parse` to install. Run `cue4parse` for CLI. First run downloads DLLs to `%LOCALAPPDATA%/cue4parse/libs`.
+Use `pip install cue4parse` to install, `pip show --files cue4parse` to show exe path. Run `cue4parse.exe` for CLI. 
 
 * PyPi project page: https://pypi.org/project/cue4parse/
 * Example usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
 * CLI code (bigger example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 
-Use `pip show cue4parse` to show paths, `--reinstall` to re-download DLLs, with `--rebuild` to rebuild DLLs from source.
+First run downloads DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Use `--reinstall` to re-download DLLs, with `--rebuild` to rebuild DLLs from source.
 
 ## Development
 

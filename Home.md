@@ -21,4 +21,4 @@ I didn't like the idea of installing libraries on `pip install` because it requi
 * You can install it locally with `pip install -e . --force` in the repository root. From then you can just run and debug `cli.py` and all the other files locally. Run `setup.bat` or `setup.sh` to get dlls.
 * The PyPi distro publishes automatically on toml version change in commit, using trusted publishing in the project settings.
 * Use `from cue4parse import *` for scripting, you will have all the headers and classes, see `example.py`.
-* CLI is also supposed to be extendable with `import cue4parse.cli as cli`.
+* CLI tool is also extendable with `import cue4parse.cli as cli`.

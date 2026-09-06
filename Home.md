@@ -3,10 +3,6 @@ Welcome to the CUE4Parse-Python wiki!
 * Complete replacement for [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) in Python, fully scriptable, cross-platform and doesn't need building.
 * Piggybacks off the native DLLs of the flagship product ([CUE4Parse](https://github.com/FabianFG/CUE4Parse)), doesn't implement low-level stuff.
 
-## Disclaimer
-
-I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run, either from FModel CDN or builds from CUE4Parse repository (or skips that if libraries are already there). You can update current version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs` (`~/.local/share/cue4parse/libs` on Linux).
-
 ## Installation
 
 Use `pip install cue4parse` to install, `pip show --files cue4parse` to show exe path. Run `cue4parse.exe` binary for CLI. 
@@ -16,6 +12,10 @@ Use `pip install cue4parse` to install, `pip show --files cue4parse` to show exe
 * CLI code (bigger example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 
 First run pulls DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Use `--reinstall` to re-download, optional `--rebuild` to rebuild.
+
+## Disclaimer
+
+I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run, either from FModel CDN or builds from CUE4Parse repository (or skips that if libraries are already there). You can update current version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs` (`~/.local/share/cue4parse/libs` on Linux).
 
 ## Development
 * You can install it locally with `pip install -e . --force` in the repository root. From then you can just run and debug `cli.py` and all the other files locally. Run `setup.bat` or `setup.sh` to get dlls.

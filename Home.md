@@ -11,11 +11,11 @@ Use `pip install cue4parse` to install, `pip show --files cue4parse` to show exe
 * Example usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
 * CLI code (bigger example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
 
-First run pulls DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Use `--reinstall` to re-download, optional `--rebuild` to rebuild.
+First run pulls DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Use `--update` to re-download, optional `--from-git` to rebuild.
 
 ## Disclaimer
 
-I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run, either from FModel CDN or builds from CUE4Parse repository. You can update current CUE4Parse version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs` (`~/.local/share/cue4parse/libs` on Linux) or with `--reinstall` and `--rebuild`.
+I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run, either from FModel CDN or builds from CUE4Parse repository. You can update current CUE4Parse version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs` (`~/.local/share/cue4parse/libs` on Linux) or with `--update` and `--from-git`.
 
 ## Development
 * You can install it locally with `pip install -e . --force` in the repository root. From then you can just run and debug `cli.py` and all the other files locally. Run `setup.bat` or `setup.sh` to get dlls.

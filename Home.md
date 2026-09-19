@@ -15,7 +15,7 @@ First run pulls DLLs to `%LOCALAPPDATA%/cue4parse/libs`. Delete this directory t
 
 ## Disclaimer
 
-I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run, either from FModel CDN or builds from CUE4Parse repository. You can update current CUE4Parse version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs` (`~/.local/share/cue4parse/libs`) or with `cue4parse --update [--from-git]`.
+I didn't like the idea of installing libraries on `pip install` because it requires packing libraries with every wheel (there is no post-install hook), that's about 20-50 megs per each version. So it downloads and installs libraries on first run, either from FModel CDN or builds from CUE4Parse repository. You can update current CUE4Parse version by deleting the libraries in `%LOCALAPPDATA%/cue4parse/libs` (`~/.local/share/cue4parse/libs` on Linux) or with `cue4parse --update [--from-git]`.
 
 ## Development
 * You can install it locally with `pip install -e . --force` in the repository root. From then you can just run and debug `cli.py` and all the other files locally. Run `setup.bat` or `setup.sh` to get dlls.

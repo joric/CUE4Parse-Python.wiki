@@ -5,7 +5,7 @@ Welcome to the CUE4Parse-Python wiki!
 
 ## Installation
 
-Use `pip install cue4parse` to build binary, `pip show --files cue4parse` to show binary path. Run `cue4parse` binary for CLI. 
+Use `pip install cue4parse` to install, `pip show --files cue4parse` to show binary path. Run `cue4parse` binary shim for CLI. 
 
 * PyPi project page: https://pypi.org/project/cue4parse/
 * Example usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py

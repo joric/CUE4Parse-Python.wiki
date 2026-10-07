@@ -9,7 +9,7 @@ Use `pip install cue4parse` to install, `pip show --files cue4parse` to show bin
 
 * PyPi project page: https://pypi.org/project/cue4parse/
 * CLI code (big example): https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/cli.py
-* Scripting usage: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
+* Scripting example: https://github.com/joric/CUE4Parse-Python/blob/main/src/cue4parse/example.py
 
 First run pulls DLLs to `%LOCALAPPDATA%/cue4parse/libs`. You may delete this directory to update libraries on the next run.
 
